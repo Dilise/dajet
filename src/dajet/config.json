@@ -1,5 +1,6 @@
 {
   "LogSize": 524288,
+  "LogArchiveLimit": 10,
   "LogFile": "dajet.log",
   "LogPath": "",
   "RootPath": "./scripts",

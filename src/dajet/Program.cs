@@ -119,6 +119,7 @@ namespace DaJet
 
             FileLogger.Default.UseLogFile(Config.LogFile);
             FileLogger.Default.UseLogSize(Config.LogSize);
+            FileLogger.Default.UseLogArchiveLimit(Config.LogArchiveLimit);
             FileLogger.Default.UseCatalog(Config.LogPath);
 
             ShowDaJetVersion(false);
@@ -129,6 +130,7 @@ namespace DaJet
             FileLogger.Default.Write($"[LOG PATH] {Config.LogPath}");
             FileLogger.Default.Write($"[LOG FILE] {Config.LogFile}");
             FileLogger.Default.Write($"[LOG SIZE] {Config.LogSize} bytes");
+            FileLogger.Default.Write($"[LOG ARCHIVE LIMIT] {Config.LogArchiveLimit}");
             FileLogger.Default.Write($"[ROOT] {Config.RootPath}");
             FileLogger.Default.Write($"[REFRESH] {Config.Refresh} seconds");
 
